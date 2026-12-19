@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/36590919/README.1.md)
+[README.md](https://github.com/user-attachments/files/36590919/README.1.md)
 # Seberapa Mending? 🤔
 
 Web app untuk membandingkan dirimu dengan orang Indonesia lain: gaji, tinggi, berat, pendidikan, rokok, olahraga, tidur, rumah, sampai IQ. Hasilnya bisa dibagikan sebagai gambar Story atau teks ke X, Threads, dan WhatsApp.
